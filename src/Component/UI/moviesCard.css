@@ -1,0 +1,140 @@
+/* General Body and Container Styling */
+body {
+    font-family: 'Inter', sans-serif; /* Using Inter font as per instructions */
+    margin: 0;
+    padding: 0;
+    background-color: #f0f2f5; /* Light gray background */
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Align to top for better content flow */
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+
+/* Header Styling */
+header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-size: 3.5rem; /* Larger font size for impact */
+    color: #333;
+    font-weight: 800; /* Extra bold */
+    letter-spacing: -1px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+/* Cards List Styling */
+.cards {
+    display: grid;
+    /* Default to 4 columns for larger screens */
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px; /* Space between cards */
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Individual Pokemon Card Styling */
+.pokemon-card {
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden; /* Ensure content stays within rounded corners */
+}
+
+.pokemon-card:hover {
+    transform: translateY(-8px) scale(1.02); /* Lift and slightly enlarge on hover */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Pokemon Image Styling */
+.pokemon-image {
+    width: 180px; /* Fixed width for images */
+    height: 180px; /* Fixed height for images */
+    object-fit: contain; /* Ensure image fits without cropping */
+    margin-bottom: 20px;
+    filter: drop-shadow(2px 4px 6px rgba(0, 0, 0, 0.1)); /* Soft shadow for image */
+}
+
+/* Pokemon Name Styling */
+.pokemon-name {
+    font-size: 2.2rem; /* Larger name font */
+    font-weight: 700;
+    color: #2c3e50; /* Darker text color */
+    text-transform: capitalize; /* Capitalize first letter */
+    margin-bottom: 15px;
+    text-shadow: 0.5px 0.5px 1px rgba(0, 0, 0, 0.03);
+}
+
+/* Pokemon Info Styling */
+.pokemon-info {
+    font-size: 1.1rem;
+    color: #555;
+    padding: 8px 15px;
+    border-radius: 20px;
+    background-color: #e8f0fe; /* Light blue background for info */
+    border: 1px solid #cce0ff; /* Light blue border */
+    margin-top: 10px;
+    display: inline-block; /* To make padding effective */
+}
+
+/* Highlight for Pokemon Info (e.g., types) */
+.pokemon-highlgt {
+    font-weight: 600; /* Make text bolder */
+    color: #2980b9; /* Stronger blue for highlighted text */
+}
+
+/* Pokemon Info Styling */
+.pokemon-info {
+    font-size: 1.1rem;
+    color: #555;
+    padding: 8px 15px;
+    border-radius: 20px;
+    background-color: #e8f0fe; /* Light blue background for info */
+    border: 1px solid #cce0ff; /* Light blue border */
+    margin-top: 10px;
+    display: inline-block; /* To make padding effective */
+    white-space: nowrap; /* Prevent text from wrapping */
+}
+
+/* Highlight for Pokemon Info (e.g., types) */
+.pokemon-highlgt {
+    font-weight: 600; /* Make text bolder */
+    color: #2980b9; /* Stronger blue for highlighted text */
+}
+
+/* Grid for three columns */
+.grid-three-cols {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Three equal columns */
+    gap: 10px; /* Space between the info elements */
+    width: 100%; /* Ensure it takes full width of its parent */
+    margin-top: 15px; /* Add some space above this section */
+}
+
+.grid-three-cols .pokemon-info {
+    font-size: 0.95rem; /* Slightly smaller font for these details */
+    padding: 6px 10px; /* Adjust padding */
+    margin: 0; /* Remove default margin from paragraphs */
+    display: flex; /* Use flex to align span and value */
+    justify-content: center; /* Center content horizontally */
+    align-items: center; /* Center content vertically */
+    flex-wrap: wrap; /* Allow content to wrap if needed */
+    text-align: center; /* Ensure text alignment */
+    line-height: 1.2; /* Adjust line height */
+}
+
+.grid-three-cols .pokemon-info span {
+    font-weight: 700; /* Make the label bold */
+    color: #34495e; /* Darker color for labels */
+    margin-right: 5px; /* Space between label and value */
+}

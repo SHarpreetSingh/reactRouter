@@ -1,0 +1,65 @@
+.accordion-title-container p {
+    color: white;
+}
+
+.accordion-section {
+    /* width: 90%; */
+    max-width: 800px;
+    margin: 2rem auto;
+    font-family: 'Inter', sans-serif;
+}
+
+.accordion-section h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 2rem;
+}
+
+.accordion-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.accordion-item {
+    background-color: #ecf0f1;
+    border: 1px solid #bdc3c7;
+    margin-bottom: 1rem;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.accordion-title-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 1.5rem;
+    cursor: pointer;
+    background-color: #34495e;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.accordion-title-container:hover {
+    background-color: #2c3e50;
+}
+
+.accordion-content {
+    padding: 1.5rem;
+    line-height: 1.6;
+    color: #34495e;
+    background-color: #f4f6f8;
+    border-top: 1px solid #bdc3c7;
+}
+
+.accordion-button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 0;
+    transition: transform 0.2s ease-in-out;
+}

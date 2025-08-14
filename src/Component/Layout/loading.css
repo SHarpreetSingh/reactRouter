@@ -1,0 +1,39 @@
+/* styles.css */
+
+/* Container for the loader to center it */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Takes full viewport height to center vertically */
+    background-color: #f0f2f5; /* Light background for visibility */
+}
+
+/* Section specifically for the loader, ensures it's centered within its container */
+.loader-section {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* The loader spinner itself */
+.loader {
+    border: 8px solid #f3f3f3; /* Light grey border */
+    border-top: 8px solid #3498db; /* Blue border for the spinning part */
+    border-radius: 50%; /* Makes it circular */
+    width: 60px; /* Size of the loader */
+    height: 60px; /* Size of the loader */
+    animation: spin 1s linear infinite; /* Apply the spin animation */
+}
+
+/* Keyframes for the spinning animation */
+@keyframes spin {
+    0% {
+        transform: rotate(0deg); /* Start at 0 degrees */
+    }
+    100% {
+        transform: rotate(360deg); /* Rotate a full 360 degrees */
+    }
+}

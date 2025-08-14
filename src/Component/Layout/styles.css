@@ -1,0 +1,109 @@
+/*
+  This CSS file provides all the styling for the React Navbar component.
+  The styles are based on the Tailwind classes used in the previous example.
+*/
+
+/* General Body Styling */
+body {
+  /* This is crucial: padding on the body to prevent content from hiding behind the fixed nav bar. */
+  padding-top: 64px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  background-color: #f3f4f6; /* Equivalent of bg-gray-100 */
+  color: #1f2937; /* Equivalent of text-gray-800 */
+}
+
+/* Navbar Container */
+.navbar {
+  position: fixed; /* Makes the navbar stick to the top */
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #1f2937; /* Equivalent of bg-gray-900 */
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); /* Equivalent of shadow-lg */
+  z-index: 50; /* Ensures the navbar is on top */
+  padding: 1rem; /* Equivalent of p-4 */
+}
+
+/* Navbar inner container for layout */
+.navbar-container {
+  max-width: 1280px; /* Equivalent of container mx-auto */
+  margin: 0 auto;
+  padding-left: 1rem; /* Equivalent of px-4 */
+  padding-right: 1rem;
+  display: flex; /* Equivalent of flex */
+  justify-content: space-between; /* Equivalent of justify-between */
+  align-items: center; /* Equivalent of items-center */
+  height: 4rem; /* Equivalent of h-16 */
+}
+
+/* Brand/Logo */
+.navbar-brand {
+  color: #ffffff; /* Equivalent of text-white */
+  font-size: 1.5rem; /* Equivalent of text-2xl */
+  font-weight: 700; /* Equivalent of font-bold */
+}
+
+/* Navigation Links List */
+.nav-links {
+  display: flex; /* Equivalent of flex */
+  list-style: none; /* Removes bullet points */
+  margin: 0;
+  padding: 0;
+  gap: 1.5rem; /* Equivalent of space-x-6 */
+}
+
+.nav-link a {
+  color: #d1d5db; /* Equivalent of text-gray-300 */
+  font-size: 1.125rem; /* Equivalent of text-lg */
+  transition: color 0.3s ease; /* Equivalent of transition-colors duration-300 */
+  text-decoration: none;
+}
+
+.nav-link a:hover {
+  color: #ffffff; /* Equivalent of hover:text-white */
+}
+
+.nav-link a.active {
+  color: #60a5fa; /* Equivalent of text-blue-400 */
+  font-weight: 700; /* Equivalent of font-bold */
+}
+
+.nav-link a.active-link {
+  font-weight: bolder;
+  color:red; /* Equivalent of text-blue-400 */
+
+}
+
+/* Page Components */
+.page-container {
+  min-height: calc(100vh - 64px); /* Fills the remaining viewport height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 5rem; /* Equivalent of p-20 */
+}
+
+.home-page {
+  background-color: #eff6ff; /* Equivalent of bg-blue-50 */
+}
+
+.about-page {
+  background-color: #ffffff; /* Equivalent of bg-white */
+}
+
+.contact-page {
+  background-color: #f3f4f6; /* Equivalent of bg-gray-100 */
+}
+
+.page-title {
+  font-size: 2.25rem; /* Equivalent of text-4xl */
+  font-weight: 700; /* Equivalent of font-bold */
+  color: #1f2937; /* Equivalent of text-gray-800 */
+  margin-bottom: 1rem; /* Equivalent of mb-4 */
+}
+
+.page-text {
+  font-size: 1.125rem; /* Equivalent of text-lg */
+  color: #4b5563; /* Equivalent of text-gray-600 */
+}

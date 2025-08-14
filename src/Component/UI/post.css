@@ -1,0 +1,51 @@
+p,
+a,
+li,
+input {
+  font-size: 0.8rem;
+  letter-spacing: 0.12rem;
+  line-height: 1.5;
+  color: black;
+}
+
+button {
+  padding: 0.8 rem 3.2rem;
+  border-radius: 0.3rem;
+  font-size: 15px;
+  margin-left: 1.2rem;
+  cursor: pointer;
+}
+
+.main-sec {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 97px;
+}
+
+/* Corrected the selector from 'sec-post' to '.sec-post' */
+.sec-post {
+  width: 90%;
+  margin: 0 auto; /* Added margin to center it */
+}
+
+/* Corrected the nested selector to a standard CSS selector */
+.sec-post ol {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3.2rem;
+}
+
+.sec-post li {
+  background-color: blue;
+  padding: 1.6rem;
+  border-radius: 0.3rem;
+list-style-position: inside ;
+}
+
+.sec-post .btn-del{
+  background-color: #e74c3c;
+}
